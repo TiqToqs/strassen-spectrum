@@ -36,7 +36,6 @@ defaults:
       layout: single
       permalink: /:title/
       show_date: true
-      read_time: true
 
 # ---- Build ----
 markdown: kramdown
