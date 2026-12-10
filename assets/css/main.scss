@@ -72,3 +72,8 @@ search: false
     }
   }
 }
+
+// Post list: no "Recent Posts" heading, the page title already says what this is
+.layout--home .archive__subtitle {
+  display: none;
+}
