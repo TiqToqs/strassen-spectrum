@@ -1,0 +1,48 @@
+# ---- Edit these ----
+title: "Strassen Spectrum"
+name: "Your Name"
+description: "A short description of the blog."
+minimal_mistakes_skin: "default" # air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+
+# Must match the name of this repository.
+baseurl: "/strassen-spectrum"
+
+# ---- Theme ----
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+locale: "en-US"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+
+# ---- Blog ----
+paginate: 10
+paginate_path: /page:num/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      permalink: /:title/
+      show_date: true
+      read_time: true
+      mathjax: true
+
+# ---- Build ----
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+excerpt_separator: "\n\n"
+sass:
+  style: compressed
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
