@@ -2,6 +2,10 @@
   Based on the Minimal Mistakes 4.28.1 masthead.
   Left: the TiqToqs logo (links to the main site), or on a post a back arrow
   (links to the post list). Then the blog title. No navigation links.
+
+  The theme renders this file once and reuses it on every page (include_cached),
+  so it can't check which page it is on. Both links are always here, and
+  assets/css/main.scss shows the arrow only on posts (body class layout--single).
 {% endcomment %}
 {% assign locale = include.locale | default: site.locale %}
 
@@ -9,15 +13,12 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
-        {% if page.collection == "posts" %}
-          <a class="site-back" href="{{ '/' | relative_url }}" title="All posts">
-            <i class="fas fa-arrow-left" aria-hidden="true"></i>
-            <span class="visually-hidden">All posts</span>
-          </a>
-        {% else %}
-          {% comment %} "/" without relative_url: the main site, outside /strassen-spectrum/ {% endcomment %}
-          <a class="site-logo" href="/"><img src="{{ '/assets/images/logo-header.png' | relative_url }}" alt="TiqToqs"></a>
-        {% endif %}
+        <a class="site-back" href="{{ '/' | relative_url }}" title="All posts">
+          <i class="fas fa-arrow-left" aria-hidden="true"></i>
+          <span class="visually-hidden">All posts</span>
+        </a>
+        {% comment %} "/" without relative_url: the main site, outside /strassen-spectrum/ {% endcomment %}
+        <a class="site-logo" href="/"><img src="{{ '/assets/images/logo-header.png' | relative_url }}" alt="TiqToqs"></a>
         <a class="site-title" href="{{ '/' | relative_url }}">
           {{ site.masthead_title | default: site.title | escape_once | strip }}
         </a>

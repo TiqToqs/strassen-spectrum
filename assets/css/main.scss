@@ -41,7 +41,7 @@ search: false
   }
 
   a.site-back {
-    display: flex;
+    display: none; // shown on posts, below
     align-items: center;
     justify-content: center;
     width: 2rem;
@@ -53,6 +53,22 @@ search: false
 
     &:hover {
       background-color: rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  // The header is the same on every page (see _includes/masthead.html):
+  // posts show the back arrow, every other page the logo
+  .layout--single & {
+    a.site-logo {
+      display: none;
+
+      + a.site-title {
+        margin-inline-start: 0;
+      }
+    }
+
+    a.site-back {
+      display: flex;
     }
   }
 }
