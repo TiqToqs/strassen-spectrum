@@ -36,6 +36,7 @@ defaults:
       layout: single
       permalink: /:title/
       show_date: true
+      classes: wide # no empty right-hand column (table of contents) on posts
 
 # ---- Build ----
 markdown: kramdown
