@@ -3,6 +3,7 @@ title: "Strassen Spectrum"
 name: "Your Name"
 description: "A short description of the blog."
 minimal_mistakes_skin: "sunrise" # air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+copyright: "TiqToqs" # name in the footer, linked to the main site
 
 # Must match the name of this repository.
 baseurl: "/strassen-spectrum"
@@ -19,6 +20,11 @@ plugins:
   - jekyll-feed
 
 # ---- Blog ----
+# feed.xml is still built; this only hides its link in the footer,
+# so the footer matches the main site's.
+atom_feed:
+  hide: true
+
 paginate: 10
 paginate_path: /page:num/
 
@@ -31,7 +37,6 @@ defaults:
       permalink: /:title/
       show_date: true
       read_time: true
-      mathjax: true
 
 # ---- Build ----
 markdown: kramdown

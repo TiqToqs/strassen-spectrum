@@ -1,0 +1,23 @@
+---
+# The dashes are required so Jekyll processes this file
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+// Compact footer, as on the main site's landing page
+.page__footer {
+  footer {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 0.75em;
+    padding-bottom: 0.75em;
+  }
+}
+
+.page__footer-copyright {
+  font-size: 0.65em;
+}
