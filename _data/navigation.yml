@@ -1,4 +1,0 @@
-main:
-  # "/../" steps out of /strassen-spectrum/ to the main site
-  - title: "Home"
-    url: /../

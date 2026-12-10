@@ -1,0 +1,34 @@
+{% comment %}
+  Based on the Minimal Mistakes 4.28.1 masthead.
+  Left: the TiqToqs logo (links to the main site), or on a post a back arrow
+  (links to the post list). Then the blog title. No navigation links.
+{% endcomment %}
+{% assign locale = include.locale | default: site.locale %}
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        {% if page.collection == "posts" %}
+          <a class="site-back" href="{{ '/' | relative_url }}" title="All posts">
+            <i class="fas fa-arrow-left" aria-hidden="true"></i>
+            <span class="visually-hidden">All posts</span>
+          </a>
+        {% else %}
+          {% comment %} "/" without relative_url: the main site, outside /strassen-spectrum/ {% endcomment %}
+          <a class="site-logo" href="/"><img src="{{ '/assets/images/logo-header.png' | relative_url }}" alt="TiqToqs"></a>
+        {% endif %}
+        <a class="site-title" href="{{ '/' | relative_url }}">
+          {{ site.masthead_title | default: site.title | escape_once | strip }}
+        </a>
+        {% comment %} Kept empty: the theme's menu script expects these. {% endcomment %}
+        <ul class="visible-links"></ul>
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">{{ site.data.ui-text[locale].menu_label | default: "Toggle menu" }}</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

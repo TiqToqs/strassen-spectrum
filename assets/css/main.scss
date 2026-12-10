@@ -21,3 +21,38 @@ search: false
 .page__footer-copyright {
   font-size: 0.65em;
 }
+
+// Header: logo or back arrow on the left, then the blog title
+.greedy-nav {
+  a.site-logo {
+    margin-inline-end: 0;
+    padding-inline-end: 1rem;
+    border-inline-end: 1px solid rgba(0, 0, 0, 0.25); // divider between logo and title
+
+    + a.site-title {
+      margin-inline-start: 1rem;
+    }
+
+    img {
+      display: block;
+      height: 1.75rem;
+      max-height: none;
+    }
+  }
+
+  a.site-back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    margin-inline-start: 0;
+    margin-inline-end: 0.25rem;
+    border-radius: 50%;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.1);
+    }
+  }
+}
