@@ -28,6 +28,10 @@ atom_feed:
 paginate: 10
 paginate_path: /page:num/
 
+# Publish posts dated in the future too (e.g. upcoming sessions).
+# By default Jekyll leaves them out until the date has passed.
+future: true
+
 defaults:
   - scope:
       path: ""
