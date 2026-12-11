@@ -23,7 +23,7 @@ We plan to base our sessions on the following literature.
 - Mendel & Naor, *Nonlinear spectral calculus and super-expanders*, Publ. Math. IHÉS 119 (2014) — [doi:10.1007/s10240-013-0053-2](https://doi.org/10.1007/s10240-013-0053-2)
 - Meinrenken, *Clifford Algebras and Lie Theory* (2013) — [doi:10.1007/978-3-642-36216-3](https://doi.org/10.1007/978-3-642-36216-3)
 - Khoruzhii, note on the crossing identity — link not found (see the Euclidean-geometry paper's bibliography)
-- O'Donnell, two lectures on OpenAI's circuit lower bounds (YouTube) — link not found (see `odonell-youtube.md`)     
+- O'Donnell, two lectures on OpenAI's circuit lower bounds [YouTube](https://www.youtube.com/watch?v=ZYI3rejibNM&list=PLTYMkc8ojkdQ)
 
 The following is a rough outline of how the material might be treated over the span of 10 sessions. Of course nothing is set in stone and we will probably modify this plan based on our progress.
 
