@@ -38,5 +38,5 @@ This is based on the following literature.
 - Batcher, *Sorting networks and their applications* (1968) — [doi:10.1145/1468075.1468121](https://doi.org/10.1145/1468075.1468121)
 - Mendel & Naor, *Nonlinear spectral calculus and super-expanders*, Publ. Math. IHÉS 119 (2014) — [doi:10.1007/s10240-013-0053-2](https://doi.org/10.1007/s10240-013-0053-2)
 - Meinrenken, *Clifford Algebras and Lie Theory* (2013) — [doi:10.1007/978-3-642-36216-3](https://doi.org/10.1007/978-3-642-36216-3)
-- Khoruzhii, note on the crossing identity — link not found (see the Euclidean-geometry paper's bibliography)
-- O'Donnell, two lectures on OpenAI's circuit lower bounds [YouTube](https://www.youtube.com/watch?v=ZYI3rejibNM&list=PLTYMkc8ojkdQ)
+- Khoruzhii, note on the crossing identity — [Note](https://lemmata.iol.berlin/crossing-decomposition)
+- O'Donnell, two lectures on OpenAI's circuit lower bounds — [YouTube](https://www.youtube.com/watch?v=ZYI3rejibNM&list=PLTYMkc8ojkdQ)
