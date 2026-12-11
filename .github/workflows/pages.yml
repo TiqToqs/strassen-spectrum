@@ -1,0 +1,61 @@
+# Builds the site in webpage/ with the posts from the repository root, and
+# publishes it to GitHub Pages.
+# Needs Settings > Pages > Build and deployment > Source: "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push waits rather than cancelling one in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Jekyll only reads posts from _posts inside its source folder.
+      - name: Copy the posts into webpage/_posts
+        run: |
+          mkdir -p webpage/_posts
+          find . -maxdepth 1 -name '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*.md' -exec cp {} webpage/_posts/ \;
+          ls webpage/_posts
+
+      # Images next to the posts (also in folders, e.g. images/plot.png) go to the
+      # same place in webpage/, so ![](plot.png) in a post finds them on the site.
+      - name: Copy the images into webpage/
+        run: |
+          find . \( -path ./webpage -o -path ./.git -o -path ./.github \) -prune -o -type f \
+            \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.gif' \
+               -o -iname '*.svg' -o -iname '*.webp' \) -print \
+            -exec cp --parents {} webpage/ \;
+
+      - uses: actions/configure-pages@v5
+
+      # The same Jekyll and plugins as GitHub's own Pages build (the github-pages gem).
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./webpage
+          destination: ./_site
+
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

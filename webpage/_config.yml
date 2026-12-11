@@ -34,7 +34,10 @@ defaults:
       type: posts
     values:
       layout: single
-      permalink: /:title/
+      # No trailing slash, so that an image next to the post at the repository root,
+      # written as ![](figure.png), resolves to /strassen-spectrum/figure.png,
+      # where the deploy workflow puts it.
+      permalink: /:title
       show_date: true
 
 # ---- Build ----

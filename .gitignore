@@ -1,0 +1,11 @@
+# Filled from the posts at the root at build time (see .github/workflows/pages.yml)
+webpage/_posts/
+
+# Jekyll build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+Gemfile.lock
