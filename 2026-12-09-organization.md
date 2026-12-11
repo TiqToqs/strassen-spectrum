@@ -27,18 +27,6 @@ We plan to base our sessions on the following literature.
 
 The following is a rough outline of how the material might be treated over the span of 10 sessions. Of course nothing is set in stone and we will probably modify this plan based on our progress.
 
-| # | Title | Main reading | Level |
-|---|---|---|---|
-| 1 | Tensors, restriction, rank, border rank | Zuiddam L1 | basic |
-| 2 | Matrix multiplication, $\omega$, asymptotic rank | Zuiddam L2; 9/4 paper §1.1, §2.3–2.4 | basic |
-| 3 | Strassen's asymptotic spectrum duality | Zuiddam L4 + L6; Wigderson–Zuiddam §2–3 | intermediate |
-| 4 | Points of the spectrum; quantum functionals | Zuiddam L5, L7, L8; WZ §4.5 | intermediate |
-| 5 | **Upper bound** $$\omega \le 9/4$$ via polynomial multiplication | OpenAI Oct-2 paper; ABvZ §3–4 | intermediate |
-| 6 | Prices: a metric geometry inside the spectrum | Geometry paper §1–2; 9/4 paper §1.3, §3 | intermediate/advanced |
-| 7 | **Lower bound I**: from a strict saving to a contradiction | 9/4 paper §1.2, §1.4, §2, §4 | advanced |
-| 8 | **Lower bound II**: why $$\omega < 9/4$$ would compress networks | 9/4 paper Parts I–IV (selected) | advanced |
-| 9 | Euclidean geometry I: CAT(0) and the mean-width law | Geometry paper §3–6 | advanced |
-| 10 | Euclidean geometry II: existence of flats; outlook | Geometry paper Parts II–III | advanced (survey level) |
 
 | # | Title | Main reading | Level |
 |---|---|---|---|

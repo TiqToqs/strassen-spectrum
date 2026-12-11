@@ -8,6 +8,10 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+.page__content p {
+  font-size: 0.8em;
+}
+
 // Compact footer, as on the main site's landing page
 .page__footer {
   footer {
