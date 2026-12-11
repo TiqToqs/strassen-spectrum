@@ -77,3 +77,15 @@ search: false
 .layout--home .archive__subtitle {
   display: none;
 }
+
+// Posts: the theme keeps empty columns on both sides (for a sidebar and a table
+// of contents) that posts don't use. Drop them and centre the text instead.
+.layout--single .page {
+  @include breakpoint($large) {
+    float: none;
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+    padding-inline-end: 0;
+  }
+}
