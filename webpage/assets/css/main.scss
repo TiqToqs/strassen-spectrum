@@ -87,6 +87,13 @@ search: false
   display: none;
 }
 
+// Post list: optional subtitle of a post (see _includes/archive-single.html)
+.archive__item-subtitle {
+  margin: 0 0 0.25em;
+  font-family: $sans-serif-narrow;
+  font-size: $type-size-6;
+}
+
 // Posts: the theme keeps empty columns on both sides (for a sidebar and a table
 // of contents) that posts don't use. Drop them and centre the text instead.
 .layout--single .page {
